@@ -1,0 +1,201 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import { APP_NAME } from '../lib/constants';
+---
+
+<Layout title="How to Download YouTube Thumbnails — Guide" description="Complete guide to downloading YouTube thumbnails in high quality. Learn about resolutions, AI analysis, color extraction, and best practices.">
+  <div class="min-h-screen flex flex-col">
+    <Navbar />
+
+    <main class="flex-1 pt-24 pb-16">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-6">
+        <div class="text-center">
+          <h1 class="text-3xl sm:text-4xl font-bold text-white mb-2">
+            How to Download YouTube Thumbnails in High Quality
+          </h1>
+          <p class="text-zinc-400 text-sm">
+            Updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            YouTube thumbnails are the first thing viewers see when browsing videos. A high-quality thumbnail can dramatically increase your click-through rate (CTR) and views. But what if you need to download a thumbnail for analysis, editing, or repurposing?
+          </p>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            In this guide, we'll show you how to download YouTube thumbnails in the highest available resolution, understand thumbnail quality options, and use AI to analyze and improve your own thumbnails.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">What Are YouTube Thumbnail Resolutions?</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            YouTube generates several versions of each video's thumbnail at different resolutions:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Max Resolution (1280×720)</strong> — The highest quality available. Used for HD displays.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Standard (640×480)</strong> — Good quality for most use cases.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">High Quality (480×360)</strong> — Suitable for smaller previews.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Medium Quality (320×180)</strong> — Lower resolution for thumbnails.</span>
+            </li>
+          </ul>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Not all videos have all resolutions available. Older videos or those uploaded before 2009 may only have lower-resolution thumbnails.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">How to Download YouTube Thumbnails</h2>
+
+          <h3 class="text-sm font-medium text-white">Method 1: Using Thumbly (Recommended)</h3>
+          <ol class="space-y-2 list-decimal list-inside text-sm text-zinc-300">
+            <li>Copy the URL of any YouTube video</li>
+            <li>Paste it into the input field on <a href="/" class="text-accent hover:text-blue-400 transition-colors">{APP_NAME}</a></li>
+            <li>Click "Analyze" to detect all available resolutions</li>
+            <li>Select your preferred resolution and format (JPG, PNG, or WebP)</li>
+            <li>Click "Download" to save the thumbnail</li>
+          </ol>
+
+          <h3 class="text-sm font-medium text-white pt-2">Method 2: Manual URL Construction</h3>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            You can manually construct the thumbnail URL using the video ID:
+          </p>
+          <pre class="bg-zinc-800 rounded-xl p-3 overflow-x-auto"><code class="text-sm text-zinc-200 font-mono">https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg</code></pre>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Replace <code class="text-xs text-zinc-200 bg-zinc-800 px-1.5 py-0.5 rounded font-mono">VIDEO_ID</code> with the 11-character video ID from the YouTube URL. Replace <code class="text-xs text-zinc-200 bg-zinc-800 px-1.5 py-0.5 rounded font-mono">maxresdefault</code> with <code class="text-xs text-zinc-200 bg-zinc-800 px-1.5 py-0.5 rounded font-mono">sddefault</code>, <code class="text-xs text-zinc-200 bg-zinc-800 px-1.5 py-0.5 rounded font-mono">hqdefault</code>, <code class="text-xs text-zinc-200 bg-zinc-800 px-1.5 py-0.5 rounded font-mono">mqdefault</code>, or <code class="text-xs text-zinc-200 bg-zinc-800 px-1.5 py-0.5 rounded font-mono">default</code> for different resolutions.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Understanding Thumbnail Quality</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            A great thumbnail has several key characteristics:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">High Contrast</strong> — Text and subjects stand out from the background</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Readable Text</strong> — Any text should be large enough to read on mobile screens</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Emotional Appeal</strong> — Faces with clear emotions drive engagement</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Good Composition</strong> — Rule of thirds, balanced elements</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Limited Colors</strong> — 3-4 dominant colors create visual harmony</span>
+            </li>
+          </ul>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            {APP_NAME}'s AI analysis evaluates all of these factors and provides a CTR score along with actionable suggestions to improve your thumbnails.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">AI-Powered Thumbnail Analysis</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} includes built-in AI analysis that evaluates your thumbnail across multiple dimensions:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">CTR Score</strong> — Estimated click-through rate potential</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Readability</strong> — How easily text can be read</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Contrast</strong> — Difference between light and dark areas</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Emotion</strong> — Emotional impact of faces and colors</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Composition</strong> — Visual balance and layout quality</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Color Harmony</strong> — How well colors work together</span>
+            </li>
+          </ul>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            All analysis runs entirely in your browser. No images are uploaded to any server.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Color Palette Extraction</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Beyond analysis, {APP_NAME} extracts the dominant colors from any thumbnail and provides HEX, RGB, and HSL values. This is useful for:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Maintaining brand consistency across thumbnails</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Understanding competitor color strategies</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Creating complementary color schemes</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-4">
+          <h2 class="text-base font-semibold text-white">Frequently Asked Questions</h2>
+
+          <div class="space-y-3">
+            <div>
+              <h3 class="text-sm font-medium text-white mb-1">Can I download thumbnails in PNG or WebP?</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">Yes! While YouTube serves JPG thumbnails natively, you can download converted PNG or WebP versions.</p>
+            </div>
+            <div>
+              <h3 class="text-sm font-medium text-white mb-1">Is there a limit on downloads?</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">No, you can download as many thumbnails as you want. All features are free.</p>
+            </div>
+            <div>
+              <h3 class="text-sm font-medium text-white mb-1">Do I need to create an account?</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">No account or login is required. Just paste a URL and download.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-primary/10 border border-zinc-800/50 rounded-2xl p-6 text-center">
+          <h2 class="text-base font-semibold text-white mb-2">Get Started</h2>
+          <p class="text-sm text-zinc-300">
+            Ready to download your first thumbnail? <a href="/" class="text-accent hover:text-blue-400 transition-colors font-medium">Visit {APP_NAME}</a> and paste any YouTube URL to get started. No sign-up required.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <Footer />
+  </div>
+</Layout>

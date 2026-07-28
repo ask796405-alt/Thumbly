@@ -1,0 +1,79 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+
+const faqs = [
+  {
+    q: 'What is Thumbly?',
+    a: 'Thumbly is a free, AI-powered YouTube thumbnail downloader. Paste any YouTube link to instantly download thumbnails in the highest available resolution. Get AI analysis, color palettes, and design insights.',
+  },
+  {
+    q: 'Is Thumbly free to use?',
+    a: 'Yes, Thumbly is completely free. No account or login required. We may add premium features in the future, but the core functionality will always remain free.',
+  },
+  {
+    q: 'What YouTube URL formats are supported?',
+    a: 'We support all standard YouTube URL formats: youtube.com/watch?v=VIDEO_ID, youtu.be/VIDEO_ID, youtube.com/shorts/VIDEO_ID, and youtube.com/embed/VIDEO_ID.',
+  },
+  {
+    q: 'What thumbnail resolutions are available?',
+    a: 'Thumbly automatically detects all available resolutions: Max Resolution (1280x720), Standard (640x480), High Quality (480x360), Medium Quality (320x180), and Default (120x90). We always try to fetch the highest available resolution first.',
+  },
+  {
+    q: 'Can I download thumbnails in PNG or WebP format?',
+    a: 'Yes! While YouTube serves thumbnails in JPG format, Thumbly can convert them to PNG or WebP during download. You can also download the original JPG directly.',
+  },
+  {
+    q: 'How does the AI analysis work?',
+    a: 'Our AI analyzes your thumbnail across multiple dimensions: contrast, readability, composition, color harmony, brightness, and emotional impact. The CTR score estimates click-through potential. All analysis runs locally in your browser — no images are sent to any server.',
+  },
+  {
+    q: 'Can I use downloaded thumbnails commercially?',
+    a: 'Thumbnails are the property of the video creator. You should ensure you have proper rights or permission before using any downloaded thumbnail for commercial purposes.',
+  },
+  {
+    q: 'Does Thumbly store my data?',
+    a: 'We only store your recent searches locally in your browser using localStorage. No data is sent to our servers. You can clear your history at any time.',
+  },
+  {
+    q: 'Can I download thumbnails in bulk?',
+    a: 'You can download all available resolutions of a single video at once using the "All ZIP" button, which packages everything into a ZIP file.',
+  },
+  {
+    q: 'Will Thumbly work on mobile?',
+    a: 'Yes! Thumbly is fully responsive and works on mobile devices, tablets, and desktop. The mobile layout features a single-column design with large touch targets.',
+  },
+];
+---
+
+<Layout title="Frequently Asked Questions" description="Answers to common questions about Thumbly — YouTube thumbnail downloads, AI analysis, supported formats, and more.">
+  <div class="min-h-screen flex flex-col">
+    <Navbar />
+
+    <main class="flex-1 pt-24 pb-16">
+      <section class="max-w-3xl mx-auto px-4 sm:px-6">
+        <h1 class="text-3xl sm:text-4xl font-bold text-white mb-2">Frequently Asked Questions</h1>
+        <p class="text-zinc-400 mb-10">Everything you need to know about Thumbly</p>
+
+        <div class="space-y-3">
+          {faqs.map((faq, i) => (
+            <details class="group bg-zinc-900/40 border border-zinc-800/50 rounded-2xl overflow-hidden transition-all duration-200 open:border-zinc-700/50" itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer text-sm font-medium text-zinc-200 hover:text-white transition-colors select-none [&::-webkit-details-marker]:hidden">
+                <span itemProp="name">{faq.q}</span>
+                <svg class="w-4 h-4 text-zinc-500 group-open:rotate-180 transition-transform duration-200 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width={2} d="M19 9l-7 7-7-7" />
+                </svg>
+              </summary>
+              <div class="px-5 pb-4" itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
+                <p class="text-sm text-zinc-400 leading-relaxed" itemProp="text">{faq.a}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </section>
+    </main>
+
+    <Footer />
+  </div>
+</Layout>

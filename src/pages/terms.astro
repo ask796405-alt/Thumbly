@@ -1,0 +1,242 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import { APP_NAME, APP_URL } from '../lib/constants';
+---
+
+<Layout title="Terms of Service" description="Terms of service for Thumbly. Understand your rights, responsibilities, and legal disclaimers when using our thumbnail downloader.">
+  <div class="min-h-screen flex flex-col">
+    <Navbar />
+
+    <main class="flex-1 pt-24 pb-16">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-6">
+        <div class="text-center">
+          <h1 class="text-3xl sm:text-4xl font-bold text-white mb-2">Terms of Service</h1>
+          <p class="text-zinc-400 text-sm">Last updated: July 28, 2026</p>
+        </div>
+
+        <div class="bg-primary/10 border border-red-800/30 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Important Legal Notice</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Please read these Terms of Service carefully before using {APP_NAME}. By accessing or using {APP_NAME} ("the Service"), you acknowledge that you have read, understood, and agree to be bound by these terms. If you do not agree, you must not use the Service.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">1. Acceptance of Terms</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            By accessing or using {APP_NAME} at <a href={APP_URL} class="text-accent hover:text-blue-400 transition-colors">{APP_URL}</a>, you agree to be legally bound by these Terms of Service, our <a href="/privacy" class="text-accent hover:text-blue-400 transition-colors">Privacy Policy</a>, and all applicable laws and regulations. If you are using the Service on behalf of an organization, you represent that you have authority to bind that organization to these terms.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">2. Description of Service</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} provides a free online tool that allows users to download publicly available YouTube video thumbnails. The Service also provides optional AI-powered analysis, color palette extraction, and bulk download functionality. All thumbnail analysis and processing occurs entirely client-side in the user's browser.
+          </p>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} is not affiliated with, endorsed by, or connected to YouTube, Google LLC, or any of their subsidiaries or affiliates.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">3. User Responsibilities and Obligations</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">By using the Service, you agree and represent that:</p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>You will use the Service only for lawful purposes and in compliance with all applicable local, national, and international laws and regulations.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>You are solely responsible for any content you download, access, or obtain through the Service.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>You will not use the Service to infringe upon the intellectual property rights of any third party, including but not limited to copyright, trademark, or other proprietary rights.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>You will not attempt to disrupt, overload, abuse, or gain unauthorized access to the Service or any related systems.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>You will comply with YouTube's Terms of Service and Google's Terms of Service when using any downloaded content.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>You are at least 13 years of age, or the minimum age required in your jurisdiction to use such services.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">4. Intellectual Property Rights</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            <strong class="text-white">4.1 Ownership of Thumbnails.</strong> All YouTube video thumbnails downloaded through the Service remain the exclusive intellectual property of their respective creators, copyright holders, or YouTube/Google. {APP_NAME} does not claim any ownership over downloaded content.
+          </p>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            <strong class="text-white">4.2 User's Responsibility.</strong> You acknowledge and agree that it is your sole responsibility to determine whether you have the legal right to use, reproduce, distribute, or modify any thumbnail downloaded through the Service. {APP_NAME} makes no representation or warranty that your use of downloaded thumbnails will not infringe the rights of any third party.
+          </p>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            <strong class="text-white">4.3 Fair Use.</strong> Downloading thumbnails does not automatically grant you any license or rights to use them. Any use of downloaded content must comply with applicable copyright law, including fair use doctrines where applicable in your jurisdiction.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">5. No Responsibility for Downloaded Content</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            <strong class="text-white">You expressly acknowledge and agree that:</strong>
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>{APP_NAME} acts solely as a technical tool to retrieve publicly available thumbnails from YouTube's servers. We do not host, store, or provide any content.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>{APP_NAME} has no control over, and assumes no responsibility for, the content, accuracy, legality, or appropriateness of any thumbnails or videos accessible through the Service.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Any use of downloaded thumbnails is entirely at your own risk. You bear full responsibility for ensuring that your use of downloaded content complies with all applicable laws and regulations.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>{APP_NAME} shall not be held liable for any claims, damages, losses, or expenses arising from your use of, or inability to use, any downloaded content.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">6. DMCA and Copyright Complaints</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} respects the intellectual property rights of others. If you believe that content available through our Service infringes your copyright, please contact us at <code class="text-xs text-zinc-200 bg-zinc-800 px-1.5 py-0.5 rounded font-mono">legal@{APP_NAME.toLowerCase()}.app</code> with the following information:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>A description of the copyrighted work you claim has been infringed</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>The URL of the allegedly infringing material</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Your contact information and a statement of good-faith belief</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>A statement, under penalty of perjury, that the information is accurate and you are the copyright owner or authorized to act on their behalf</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">7. Disclaimer of Warranties</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            THE SERVICE IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR COURSE OF PERFORMANCE.
+          </p>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} does not warrant that: (a) the Service will be available at all times or uninterrupted; (b) the Service will be secure or error-free; (c) the results obtained from the Service will be accurate or reliable; (d) any defects or errors in the Service will be corrected; or (e) the Service or the servers that make it available are free of viruses or harmful components.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">8. Limitation of Liability</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL {APP_NAME.toUpperCase()}, ITS CREATOR(S), OPERATOR(S), AFFILIATES, DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Your access to, use of, or inability to access or use the Service</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Any content obtained from the Service</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Unauthorized access, use, or alteration of your transmissions or content</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Any claim arising from your use of downloaded thumbnails or content</span>
+            </li>
+          </ul>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            In no event shall the aggregate liability of {APP_NAME} exceed the amount you paid us, if any, in the past six months for the services giving rise to the claim.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">9. Indemnification</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            You agree to defend, indemnify, and hold harmless {APP_NAME}, its creator(s), operator(s), affiliates, licensors, and service providers, and their respective officers, directors, employees, contractors, agents, licensors, suppliers, successors, and assigns from and against any claims, liabilities, damages, judgments, awards, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising out of or relating to your violation of these Terms or your use of the Service, including, but not limited to:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Your use of any downloaded content in violation of applicable law or third-party rights</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Your violation of these Terms of Service</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>Your violation of any applicable law, regulation, or third-party right</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">10. Third-Party Services and Links</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            The Service may contain links to third-party websites or services (including YouTube) that are not owned or controlled by {APP_NAME}. {APP_NAME} has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third-party sites or services. You acknowledge and agree that {APP_NAME} shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any content, goods, or services available on or through any such third-party sites or services.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">11. Service Modifications</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} reserves the right to modify, suspend, or discontinue the Service (or any part thereof) at any time, with or without notice. We shall not be liable to you or any third party for any modification, suspension, or discontinuation of the Service.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">12. Governing Law and Jurisdiction</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            These Terms shall be governed by and construed in accordance with the laws of the United States, without regard to its conflict of law provisions. Any dispute arising from or relating to these Terms or the Service shall be resolved exclusively in the federal or state courts located in the United States, and you consent to the personal jurisdiction of such courts.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">13. Severability</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            If any provision of these Terms is held to be unenforceable or invalid, such provision will be modified to the minimum extent necessary to make it enforceable, and the remaining provisions shall continue in full force and effect.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">14. Changes to Terms</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            We reserve the right to modify these Terms at any time. We will notify users of any material changes by posting the updated Terms on this page with an updated revision date. Your continued use of the Service after any such changes constitutes your acceptance of the new Terms.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">15. Contact</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            If you have any questions about these Terms, please contact us at <code class="text-xs text-zinc-200 bg-zinc-800 px-1.5 py-0.5 rounded font-mono">legal@{APP_NAME.toLowerCase()}.app</code>.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <Footer />
+  </div>
+</Layout>

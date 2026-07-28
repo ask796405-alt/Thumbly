@@ -1,0 +1,25 @@
+---
+export interface Props {
+  class?: string;
+  hover?: boolean;
+  padding?: 'sm' | 'md' | 'lg';
+}
+
+const { hover = false, padding = 'lg' } = Astro.props;
+
+const paddingClasses: Record<string, string> = {
+  sm: 'p-4',
+  md: 'p-5',
+  lg: 'p-6',
+};
+---
+
+<div
+  class:list={[
+    'bg-zinc-900/60 border border-zinc-800/50 rounded-2xl transition-all duration-300',
+    paddingClasses[padding],
+    hover && 'hover:bg-zinc-900/80 hover:border-zinc-700/50 hover:shadow-lg hover:shadow-black/20',
+  ]}
+>
+  <slot />
+</div>

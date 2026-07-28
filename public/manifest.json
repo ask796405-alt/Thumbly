@@ -1,0 +1,24 @@
+{
+  "name": "Thumbly",
+  "short_name": "Thumbly",
+  "description": "Download YouTube thumbnails in highest quality. AI-powered analysis and color extraction.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090B",
+  "theme_color": "#FF0000",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["multimedia", "utilities"],
+  "lang": "en"
+}

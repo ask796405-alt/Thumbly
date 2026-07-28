@@ -1,0 +1,194 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import { APP_NAME } from '../lib/constants';
+---
+
+<Layout title="About Thumbly — Free AI-Powered YouTube Thumbnail Downloader" description="Learn about Thumbly's mission, features, and how we help creators download and analyze YouTube thumbnails with AI-powered insights.">
+  <div class="min-h-screen flex flex-col">
+    <Navbar />
+
+    <main class="flex-1 pt-24 pb-16">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-6">
+
+        <div class="text-center">
+          <h1 class="text-3xl sm:text-4xl font-bold text-white mb-2">About {APP_NAME}</h1>
+          <p class="text-zinc-400 text-sm">Building tools for YouTube creators</p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-6 text-center">
+          <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-primary flex items-center justify-center">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z"/>
+            </svg>
+          </div>
+          <h2 class="text-lg font-semibold text-white mb-2">What is {APP_NAME}?</h2>
+          <p class="text-sm text-zinc-400 leading-relaxed max-w-lg mx-auto">
+            {APP_NAME} is a free, AI-powered YouTube thumbnail downloader that helps creators, designers, and marketers download thumbnails in the highest available resolution and analyze them for design insights. No account or login required — just paste a URL and get started.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Our Mission</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            We believe every YouTube creator deserves access to professional-grade tools for understanding and improving their thumbnail strategy. Our goal is to make thumbnail analysis, design inspiration, and quality downloads available to everyone — completely free.
+          </p>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Thumbnails are the single most important factor in getting viewers to click on your videos. By providing instant access to thumbnails and AI-powered design analysis, we help creators make data-driven decisions about their visual content.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Key Features</h2>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">One-Click Download</strong> — Download thumbnails in JPG, PNG, or WebP format with a single click.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Highest Resolution</strong> — Auto-detects maxresdefault → sddefault → hqdefault for the best quality.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">AI Analysis</strong> — CTR score, readability, contrast, emotion, and composition insights.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Color Extraction</strong> — Dominant colors with HEX, RGB, and HSL values.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Bulk Download</strong> — Download all resolutions as a ZIP file.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Clipboard Integration</strong> — Copy images or URLs directly to your clipboard.</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Search History</strong> — Your recent searches are saved locally for quick access.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">How It Works</h2>
+          <ol class="space-y-3">
+            <li class="flex items-start gap-3 text-sm text-zinc-300">
+              <span class="flex items-center justify-center w-6 h-6 rounded-full bg-zinc-800 text-zinc-400 text-xs font-medium shrink-0">1</span>
+              <div>
+                <strong class="text-white">Paste a YouTube URL</strong>
+                <p class="text-zinc-400 text-xs mt-0.5">Copy any YouTube video URL and paste it into the input field. We support all formats including youtube.com/watch?v=, youtu.be/, and youtube.com/shorts/.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-zinc-300">
+              <span class="flex items-center justify-center w-6 h-6 rounded-full bg-zinc-800 text-zinc-400 text-xs font-medium shrink-0">2</span>
+              <div>
+                <strong class="text-white">Automatic Analysis</strong>
+                <p class="text-zinc-400 text-xs mt-0.5">Our AI instantly analyzes your thumbnail across 6 dimensions: contrast, readability, emotion, composition, color harmony, and brightness. You receive a CTR score and actionable suggestions.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-zinc-300">
+              <span class="flex items-center justify-center w-6 h-6 rounded-full bg-zinc-800 text-zinc-400 text-xs font-medium shrink-0">3</span>
+              <div>
+                <strong class="text-white">Download or Share</strong>
+                <p class="text-zinc-400 text-xs mt-0.5">Choose your preferred resolution and format, then download or copy the thumbnail. You can also download all resolutions at once as a ZIP file.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Privacy First</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            We take privacy seriously. {APP_NAME} runs entirely in your browser — no images are uploaded to our servers. Your search history is stored only in your browser's localStorage and never leaves your device. We don't use cookies, and no account is required to use any feature.
+          </p>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Read our full <a href="/privacy" class="text-accent hover:text-blue-400 transition-colors">Privacy Policy</a> for more details.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Technology</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} is built with modern web technologies for performance and reliability:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Astro</strong> — Static site framework for fast page loads</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">React</strong> — Interactive components with client-side hydration</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Canvas API</strong> — Client-side image analysis and color extraction</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Tailwind CSS</strong> — Utility-first styling with dark/light mode support</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span><strong class="text-white">Zustand</strong> — Lightweight state management</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Connect With Us</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Have feedback, suggestions, or just want to say hello? We'd love to hear from you. Reach out through any of these channels:
+          </p>
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2 text-sm text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 shrink-0" />
+              <span>
+                <strong class="text-white">Instagram:</strong>
+                <a href="https://www.instagram.com/phychic_aman" target="_blank" rel="noopener noreferrer" class="text-accent hover:text-blue-400 transition-colors">@phychic_aman</a>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Built with Care</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} is built with transparency in mind. We believe in open, accessible tools for everyone. We welcome feedback, bug reports, and feature requests from the community.
+          </p>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            If you find {APP_NAME} useful, consider sharing it with other creators. It helps more people discover the tool.
+          </p>
+        </div>
+
+        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-semibold text-white">Legal Disclaimer</h2>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            {APP_NAME} is a tool that retrieves publicly available thumbnails from YouTube. We do not host, store, or provide any content. Downloaded thumbnails remain the intellectual property of their respective creators or YouTube/Google.
+          </p>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            <strong class="text-white">You are solely responsible</strong> for ensuring that your use of any downloaded content complies with applicable copyright laws, YouTube's Terms of Service, and the terms of the original content creator. {APP_NAME} assumes no liability for any misuse of downloaded content.
+          </p>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Read our <a href="/terms" class="text-accent hover:text-blue-400 transition-colors">Terms of Service</a> and <a href="/privacy" class="text-accent hover:text-blue-400 transition-colors">Privacy Policy</a> for full details.
+          </p>
+        </div>
+
+        <div class="bg-primary/10 border border-zinc-800/50 rounded-2xl p-6 text-center">
+          <h2 class="text-base font-semibold text-white mb-2">Ready to Get Started?</h2>
+          <p class="text-sm text-zinc-300">
+            Download your first thumbnail now — it's fast, free, and requires no account.
+            <a href="/" class="text-accent hover:text-blue-400 transition-colors font-medium block mt-2">Go to {APP_NAME} →</a>
+          </p>
+        </div>
+
+      </div>
+    </main>
+
+    <Footer />
+  </div>
+</Layout>

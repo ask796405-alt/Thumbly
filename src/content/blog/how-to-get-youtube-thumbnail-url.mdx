@@ -1,0 +1,71 @@
+---
+title: "How to Get Any YouTube Thumbnail URL (All Resolutions)"
+description: "Learn how to construct YouTube thumbnail URLs for any video. Covers all resolution formats and includes a free tool for instant downloads."
+pubDate: 2026-07-27
+author: "Thumbly Team"
+tags: ["tutorial", "guide"]
+---
+
+Every YouTube video automatically generates multiple thumbnail images at different resolutions. Knowing how to access these URLs directly gives you control over the quality and format of the thumbnails you download.
+
+## The Thumbnail URL Pattern
+
+All YouTube thumbnails follow a consistent URL pattern:
+
+```
+https://img.youtube.com/vi/VIDEO_ID/IMAGE_KEY.jpg
+```
+
+- `VIDEO_ID`: The 11-character video identifier
+- `IMAGE_KEY`: The resolution key (see below)
+
+## Available Resolutions
+
+YouTube generates these thumbnail variants:
+
+| Image Key | Resolution | Typical Use |
+|-----------|-----------|-------------|
+| `maxresdefault` | 1280×720 | HD thumbnails (not available for all videos) |
+| `sddefault` | 640×480 | Standard resolution |
+| `hqdefault` | 480×360 | High quality |
+| `mqdefault` | 320×180 | Medium quality |
+| `default` | 120×90 | Smallest version |
+
+## Finding the Video ID
+
+The video ID is the 11-character string in the URL:
+
+- `youtube.com/watch?v=dQw4w9WgXcQ` → ID: `dQw4w9WgXcQ`
+- `youtu.be/dQw4w9WgXcQ` → ID: `dQw4w9WgXcQ`
+- `youtube.com/shorts/dQw4w9WgXcQ` → ID: `dQw4w9WgXcQ`
+
+## Examples
+
+For the video with ID `dQw4w9WgXcQ`:
+
+```text
+https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg
+https://img.youtube.com/vi/dQw4w9WgXcQ/sddefault.jpg
+https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg
+https://img.youtube.com/vi/dQw4w9WgXcQ/mqdefault.jpg
+https://img.youtube.com/vi/dQw4w9WgXcQ/default.jpg
+```
+
+## Using Thumbly for Instant Downloads
+
+Instead of manually constructing URLs, use [Thumbly](/) to automatically detect all available resolutions for any YouTube video. Just paste the URL and get instant access to all thumbnails with AI-powered analysis.
+
+Benefits of using Thumbly:
+- Automatic resolution detection
+- One-click download in JPG, PNG, or WebP
+- AI analysis with CTR score
+- Color palette extraction
+- Bulk download as ZIP
+
+## Pro Tip: Check Resolution Availability
+
+Not all videos have all resolutions. Older videos (pre-2009) may only have `hqdefault` and below. Thumbly automatically checks which resolutions exist and serves the best available option.
+
+---
+
+Start downloading thumbnails now at [Thumbly](/). No sign-up required.
