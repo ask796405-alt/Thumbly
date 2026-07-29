@@ -36,11 +36,10 @@ export default function Toast() {
 
   return (
     <div
-      className="fixed z-50 bottom-4 left-4 right-4 sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-sm"
-      style={{ bottom: 'max(1rem, env(safe-area-inset-bottom))' }}
+      className="fixed z-50 top-20 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] sm:left-auto sm:right-5 sm:translate-x-0 sm:w-auto sm:max-w-sm"
     >
       <div
-        className={`flex items-center gap-3 px-4 py-3 rounded-xl border backdrop-blur-xl shadow-2xl ${
+        className={`flex items-center gap-3 px-4 py-2.5 sm:py-3 rounded-xl border backdrop-blur-xl shadow-2xl ${
           colors[current.type]
         } ${state === 'exiting' ? 'animate-toast-out' : 'animate-toast-in'}`}
         role="alert"

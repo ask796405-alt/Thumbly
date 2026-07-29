@@ -14,13 +14,16 @@ const pageDescription = description || APP_DESCRIPTION;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" href="/favicon.ico" />
-    <link rel="manifest" href="/manifest.json" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="T" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
@@ -31,8 +34,12 @@ const pageDescription = description || APP_DESCRIPTION;
       (function() {
         var theme = localStorage.getItem('theme');
         if (theme === 'light') {
+          document.documentElement.classList.remove('dark');
           document.documentElement.classList.add('light');
           document.getElementById('theme-color').content = '#FFFFFF';
+        } else {
+          document.documentElement.classList.remove('light');
+          document.documentElement.classList.add('dark');
         }
       })();
     </script>

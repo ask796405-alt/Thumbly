@@ -1,4 +1,4 @@
-const CACHE = 'thumbly-v1';
+const CACHE = 'thumbly-v2';
 const ASSETS = ['/', '/offline'];
 
 self.addEventListener('install', (event) => {

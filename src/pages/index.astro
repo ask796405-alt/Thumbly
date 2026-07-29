@@ -11,6 +11,7 @@ import DownloadPanel from '../components/DownloadPanel';
 import AIPanel from '../components/AIPanel';
 import ColorPalette from '../components/ColorPalette';
 import Toast from '../components/ui/Toast';
+import ScrollReveal from '../components/ScrollReveal';
 ---
 
 <Layout title="Download YouTube Thumbnails — Free & AI-Powered" description="Download YouTube thumbnails in highest quality. AI-powered analysis, color extraction, and design insights for creators. Free, no login required.">
@@ -21,35 +22,49 @@ import Toast from '../components/ui/Toast';
     <main class="flex-1">
       <Hero />
 
-      <UrlInput client:load />
-      <RecentSearches client:load />
+      <ScrollReveal client:load>
+        <UrlInput client:load />
+      </ScrollReveal>
+      <ScrollReveal client:load delay={80}>
+        <RecentSearches client:load />
+      </ScrollReveal>
 
       <section id="results" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-6">
-          <div class="lg:col-span-2">
+          <ScrollReveal client:load className="lg:col-span-2" delay={0}>
             <ThumbnailPreview client:load />
-          </div>
-          <DownloadPanel client:load />
-          <MetadataPanel client:load />
-          <AIPanel client:load />
-          <ColorPalette client:load />
+          </ScrollReveal>
+          <ScrollReveal client:load delay={80}>
+            <DownloadPanel client:load />
+          </ScrollReveal>
+          <ScrollReveal client:load delay={160}>
+            <MetadataPanel client:load />
+          </ScrollReveal>
+          <ScrollReveal client:load delay={240}>
+            <AIPanel client:load />
+          </ScrollReveal>
+          <ScrollReveal client:load delay={320}>
+            <ColorPalette client:load />
+          </ScrollReveal>
         </div>
       </section>
 
-      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
-        <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-6 sm:p-8 text-center">
-          <h2 class="text-xl sm:text-2xl font-bold text-white mb-3">About Thumbly</h2>
-          <p class="text-sm text-zinc-400 leading-relaxed max-w-xl mx-auto mb-4">
-            Free AI-powered YouTube thumbnail downloader. Download thumbnails in highest quality, get AI analysis, color palettes, and design insights — no login required.
-          </p>
-          <a href="/about" class="inline-flex items-center gap-1.5 text-sm text-accent hover:text-blue-400 transition-colors font-medium focus-ring rounded-lg px-3 py-1.5">
-            Learn more about Thumbly
-            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width={2} d="M9 5l7 7-7 7" />
-            </svg>
-          </a>
-        </div>
-      </section>
+      <ScrollReveal client:load delay={100}>
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
+          <div class="bg-zinc-900/40 border border-zinc-800/50 rounded-2xl p-6 sm:p-8 text-center">
+            <h2 class="text-xl sm:text-2xl font-bold text-white mb-3">About Thumbly</h2>
+            <p class="text-sm text-zinc-400 leading-relaxed max-w-xl mx-auto mb-4">
+              Free AI-powered YouTube thumbnail downloader. Download thumbnails in highest quality, get AI analysis, color palettes, and design insights — no login required.
+            </p>
+            <a href="/about" class="inline-flex items-center gap-1.5 text-sm text-accent hover:text-blue-400 transition-colors font-medium focus-ring rounded-lg px-3 py-1.5">
+              Learn more about Thumbly
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width={2} d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </section>
+      </ScrollReveal>
     </main>
 
     <Footer />

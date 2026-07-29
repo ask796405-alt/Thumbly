@@ -2,6 +2,7 @@ import { useState, useCallback, useEffect, useRef } from 'react';
 import { useStore } from '../stores/useStore';
 import { parseYouTubeUrl } from '../lib/youtube';
 import { ClipboardPaste, Search, Loader2 } from 'lucide-react';
+import YouTubeCarousel from './YouTubeCarousel';
 
 export default function UrlInput() {
   const [url, setUrl] = useState('');
@@ -19,6 +20,7 @@ export default function UrlInput() {
 
   useEffect(() => {
     if (prevLoading.current && !loading && videoId) {
+      setUrl('');
       const el = document.getElementById('results');
       if (el) {
         const lenis = (window as unknown as Record<string, unknown>).lenis as { scrollTo: (y: number) => void } | undefined;
@@ -142,14 +144,7 @@ export default function UrlInput() {
         )}
       </div>
 
-      <div className="flex items-center gap-3 mt-3 text-xs text-zinc-500 justify-center">
-        <span>Supports:</span>
-        <span className="px-2 py-0.5 bg-zinc-800/50 rounded-md font-mono">youtube.com/watch?v=</span>
-        <span className="text-zinc-700">|</span>
-        <span className="px-2 py-0.5 bg-zinc-800/50 rounded-md font-mono">youtu.be/</span>
-        <span className="text-zinc-700">|</span>
-        <span className="px-2 py-0.5 bg-zinc-800/50 rounded-md font-mono">/shorts/</span>
-      </div>
+      <YouTubeCarousel />
     </section>
   );
 }
